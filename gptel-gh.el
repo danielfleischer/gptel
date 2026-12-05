@@ -379,7 +379,7 @@ Please set one up with `gptel-make-gh-copilot' first")))))
          (gptel--url-retrieve
              "https://api.github.com/copilot_internal/v2/token"
            :method 'get
-           :headers `(("authorization"
+           :headers `(("Authorization"
                        . ,(format "token %s" (gptel--gh-github-token gptel-backend)))
                       ,@gptel--gh-auth-common-headers))))
     (if (not (plist-get token :token))
